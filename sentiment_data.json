@@ -1,23 +1,23 @@
 {
   "sentiment": "bullish",
-  "bullish_percent": 15.6,
-  "bearish_percent": 4.4,
-  "neutral_percent": 80.0,
-  "last_updated": "2026-12-11T02:13:51.140040",
+  "bullish_percent": 12.7,
+  "bearish_percent": 4.6,
+  "neutral_percent": 82.6,
+  "last_updated": "2026-12-12T02:01:51.865382",
   "total_posts": 39,
   "source_breakdown": {
     "r/stocks": {
       "bullish": 1,
-      "bearish": 1,
-      "neutral": 8,
+      "bearish": 0,
+      "neutral": 9,
       "total_posts": 10,
       "weight": 1.0,
       "type": "reddit"
     },
     "r/investing": {
-      "bullish": 2,
+      "bullish": 1,
       "bearish": 0,
-      "neutral": 6,
+      "neutral": 7,
       "total_posts": 8,
       "weight": 1.2,
       "type": "reddit"
@@ -32,8 +32,8 @@
     },
     "r/ValueInvesting": {
       "bullish": 1,
-      "bearish": 0,
-      "neutral": 4,
+      "bearish": 1,
+      "neutral": 3,
       "total_posts": 5,
       "weight": 1.1,
       "type": "reddit"
